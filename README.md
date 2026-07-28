@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sai Krishna Dinesan</h1>
-<h3 align="center">MCA Student | AI & Machine Learning Enthusiast | Python Developer | Computer Vision Explorer</h3>
+<h3 align="center">MCA Student | AI & Machine Learning Enthusiast | Python Developer </h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=500&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Artificial+Intelligence+%7C+Machine+Learning;Python+Developer;Always+Learning+Something+New+🚀" />
